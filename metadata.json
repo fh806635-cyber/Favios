@@ -1,0 +1,6 @@
+{
+  "name": "APKFlash",
+  "description": "Plataforma simples e direta para adicionar, gerenciar e baixar arquivos APK de jogos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
